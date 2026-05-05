@@ -1,0 +1,3 @@
+## 2026-05-05 — Accessibility: Skip Link & Main Landmark
+**Learning:** This classic static theme (using Bootstrap 4 classes) lacked an accessible entry point to bypass the primary navigation, which is problematic for keyboard users given the fixed top menu. Furthermore, the main content wasn't encapsulated in an HTML5 landmark, making it harder to navigate via screen readers.
+**Action:** Always verify a `skip-link` pointing to `#main` (or equivalent ID) exists as the first element in the body, properly styled via CSS on focus (`position: fixed`, high `z-index`), and that a `<main>` container properly encloses the key page content below the header.
