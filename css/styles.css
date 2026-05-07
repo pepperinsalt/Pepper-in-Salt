@@ -7291,6 +7291,23 @@ button.bg-dark:focus {
   white-space: normal;
 }
 
+.skip-link.sr-only-focusable:focus {
+  clip: auto;
+  clip-path: none;
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  height: auto;
+  left: 1rem;
+  padding: 1rem 1.5rem;
+  top: 1rem;
+  width: auto;
+  z-index: 100000;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 0.5rem;
+}
+
 .shadow-sm {
   box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
 }

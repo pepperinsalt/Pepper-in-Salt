@@ -1,0 +1,3 @@
+## 2026-05-07 — [Accessibility Improvements]
+**Learning:** Implemented skip-to-content links by adding a hidden link targeting a landmark main wrapper. Also ensured social links had `aria-label` and `aria-hidden="true"` attributes to be screen reader compliant.
+**Action:** Use these patterns as standard practice. Hide the text for screen readers until focused using a `.skip-link.screen-reader-text:focus` class with absolute positioning so it doesn't break layout while providing accessibility. Add `aria-label` properties specifically for social buttons.
