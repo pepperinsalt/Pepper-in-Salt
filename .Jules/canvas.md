@@ -1,0 +1,3 @@
+## 2024-05-10 — Skip Links in Bootstrap Themes
+**Learning:** This theme uses Bootstrap 4, which provides built-in `.sr-only` and `.sr-only-focusable` classes for visually hiding elements accessibly. Using these instead of the typical WordPress `.screen-reader-text` class maintains consistency with the theme's existing utility classes. When combined with a fixed header, the `:focus` state must use `position: absolute` with a high `z-index` so the skip link doesn't get obscured.
+**Action:** When working on Bootstrap-based WordPress themes, leverage Bootstrap's screen-reader utilities (`sr-only`) rather than assuming WordPress core classes exist, and always test skip link focus visibility against fixed `navbar` elements.

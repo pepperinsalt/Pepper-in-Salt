@@ -10181,3 +10181,21 @@ form .row:first-child .floating-label-form-group {
 .btn-social {
   margin-bottom: 0.5rem;
 }
+/* Skip link styles */
+.skip-link.sr-only-focusable:focus {
+    clip: auto;
+    clip-path: none;
+    display: block;
+    font-size: 1rem;
+    font-weight: 700;
+    height: auto;
+    left: 1rem;
+    padding: 1rem 1.5rem;
+    top: 1rem;
+    width: auto;
+    z-index: 100000;
+    background: #2c3e50; /* Same as bg-secondary */
+    color: #fff;
+    border-radius: 4px;
+    position: absolute;
+}
