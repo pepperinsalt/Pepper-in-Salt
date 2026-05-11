@@ -1,0 +1,3 @@
+## 2024-05-24 — Skip Link Focus Visibility
+**Learning:** In a Bootstrap 4 theme with a fixed top navigation bar, the native `.sr-only-focusable` class brings the skip link into view, but it can appear underneath the fixed navigation if `z-index` and absolute positioning are not explicitly managed.
+**Action:** Always append custom CSS to `.skip-link.sr-only-focusable:focus` using `position: absolute`, a high `z-index`, and adequate padding to ensure it remains visible above fixed headers.
