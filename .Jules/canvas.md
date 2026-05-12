@@ -1,0 +1,3 @@
+## 2024-05-18 — Accessible Skip Link in Bootstrap 4 themes
+**Learning:** Bootstrap 4's default `.sr-only-focusable:focus` uses `position: static` when focused. In themes with fixed headers/navigation (like `navbar-expand-lg fixed-top`), this static positioning can cause the skip link to push content down or get trapped behind the fixed header depending on document flow.
+**Action:** When adding accessible skip links (`.sr-only .sr-only-focusable`) to themes with fixed navigation, always override the focus state to use `position: absolute`, a high `z-index`, and explicit positioning (`top`, `left`) to ensure it reliably renders over the navigation without causing layout shifts.
