@@ -7291,6 +7291,19 @@ button.bg-dark:focus {
   white-space: normal;
 }
 
+.skip-link.sr-only-focusable:focus {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 1050; /* Above fixed navbar which is usually 1030 */
+  padding: 1rem 1.5rem;
+  background-color: var(--primary);
+  color: #fff;
+  border-radius: 0.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
 .shadow-sm {
   box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
 }
