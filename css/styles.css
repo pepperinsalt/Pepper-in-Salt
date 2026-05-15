@@ -10181,3 +10181,16 @@ form .row:first-child .floating-label-form-group {
 .btn-social {
   margin-bottom: 0.5rem;
 }
+/* Skip link styling for accessibility */
+.skip-link:focus {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 1050; /* Ensure it's above the fixed navbar (z-index 1030 in BS4) */
+  background: #1abc9c; /* Primary teal color to match theme */
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  text-decoration: none;
+  font-weight: bold;
+}
