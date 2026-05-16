@@ -1,0 +1,3 @@
+## 2024-05-15 — Skip Links and Fixed Navigations
+**Learning:** Bootstrap 4's `.sr-only-focusable` defaults to `position: static` on focus. When a theme uses a fixed navigation bar (`.fixed-top` with high `z-index`, e.g. 1030), the skip link will be visually hidden beneath the navigation bar because it stays in its normal document flow position.
+**Action:** When adding skip links to themes with fixed navigation, append custom CSS for `.skip-link.sr-only-focusable:focus` to set `position: absolute`, a high `z-index` (e.g. 1040), and appropriate spacing/styling to ensure it is visible to sighted keyboard users.
