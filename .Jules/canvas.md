@@ -1,0 +1,3 @@
+## 2024-05-18 — Accessible Skip Links with Bootstrap 4
+**Learning:** When adding a skip-to-content link in a theme using Bootstrap 4, the `.sr-only sr-only-focusable` classes properly hide the element from sighted users while keeping it accessible to screen readers, and reveal it on focus. However, due to fixed top navigation bars (`.fixed-top`), the default static positioning of `.sr-only-focusable:focus` might cause the link to be hidden under or behind the navbar.
+**Action:** Always ensure the custom `:focus` state for the `.skip-link` sets `position: absolute` with a high `z-index` (e.g., `z-index: 10000`) and appropriate `top`/`left` offsets so that the skip link visibly drops down *above* the fixed navigation bar when receiving focus.
