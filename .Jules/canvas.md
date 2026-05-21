@@ -1,0 +1,3 @@
+## 2024-06-25 — Accessible Skip Link Implementation in Bootstrap 4 Theme
+**Learning:** This static site uses Bootstrap 4, which provides `.sr-only` and `.sr-only-focusable` classes specifically designed for skip links. No need to re-invent screen-reader hiding classes. Additionally, the skip link's focus state needed `position: absolute` with a very high `z-index` (e.g., 100000) because the theme uses a fixed navigation bar (`fixed-top`), which would otherwise overlap and obscure the skip link when focused.
+**Action:** When adding skip links to themes with fixed headers, rely on Bootstrap's built-in `.sr-only-focusable` and apply `position: absolute` combined with a high `z-index` in the `:focus` state to ensure it renders correctly on top of the fixed navigation.
