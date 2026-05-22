@@ -1,0 +1,3 @@
+## 2024-05-23 — Accessible Skip Links Over Fixed Navbars
+**Learning:** For visually hiding elements accessibly (like skip links) in Bootstrap-based themes, using the built-in `.sr-only` and `.sr-only-focusable` classes is more reliable than custom or WordPress-specific screen reader classes. However, when a theme uses a fixed navigation bar, the default focus behavior can result in the skip link being hidden behind the navbar.
+**Action:** Always combine the skip link with a custom `:focus` state that sets `position: absolute` and a `z-index` higher than the fixed navigation bar (e.g., `100000`) to ensure it is visible and usable for keyboard navigation users.
