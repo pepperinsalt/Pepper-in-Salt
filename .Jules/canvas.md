@@ -1,0 +1,3 @@
+## 2024-05-18 — Accessible Skip Link Implementation in Bootstrap 4 Theme
+**Learning:** When adding a skip link to a theme using Bootstrap 4, the built-in `.sr-only sr-only-focusable` classes provide the baseline visually hidden accessibility setup. However, the default `:focus` behavior of `.sr-only-focusable` can cause the skip link to render behind fixed navigation bars, rendering it invisible to sighted keyboard users.
+**Action:** Always ensure the custom `:focus` state for the skip link uses `position: absolute` with a high `z-index` (e.g., `100000`) and appropriate top/left positioning to ensure it appears reliably above all other header elements.
