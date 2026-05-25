@@ -1,0 +1,3 @@
+## 2024-05-18 — Accessible Skip Link Target Verification
+**Learning:** In static HTML Bootstrap themes lacking native skip link components, verifying the `z-index` of fixed navigation components (e.g., `.fixed-top` which is `1030`) is crucial to ensure focusable elements appear correctly.
+**Action:** Always verify `z-index` values of fixed elements before establishing skip link focus states to guarantee WCAG compliance and avoid obscured elements.
