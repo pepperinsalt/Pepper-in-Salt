@@ -1,0 +1,16 @@
+127.0.0.1 - - [26/May/2026 23:21:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /css/styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /css/heading.css HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /css/body.css HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /assets/img/avataaars.svg HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /assets/img/portfolio/cake.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /assets/img/portfolio/cabin.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 23:21:50] code 404, message File not found
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /assets/mail/jqBootstrapValidation.js HTTP/1.1" 404 -
+127.0.0.1 - - [26/May/2026 23:21:50] code 404, message File not found
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /assets/mail/contact_me.js HTTP/1.1" 404 -
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /js/scripts.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /assets/img/portfolio/circus.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /assets/img/portfolio/safe.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /assets/img/portfolio/game.png HTTP/1.1" 200 -
+127.0.0.1 - - [26/May/2026 23:21:50] "GET /assets/img/portfolio/submarine.png HTTP/1.1" 200 -

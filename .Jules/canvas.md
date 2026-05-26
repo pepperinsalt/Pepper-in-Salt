@@ -1,0 +1,3 @@
+## 2024-06-25 — Bootstrap 4 Skip Link Z-Index
+**Learning:** When adding a skip-to-content link to a theme that uses Bootstrap 4's `.fixed-top` navbar (which has a `z-index` of 1030), the default `.sr-only-focusable:focus` behavior will leave the skip link positioned underneath the navbar, rendering it invisible when focused via keyboard.
+**Action:** When adding `.sr-only.sr-only-focusable` skip links in Bootstrap 4 themes with fixed navbars, explicitly set `position: absolute` on the `:focus` state with a custom z-index higher than the navbar (e.g., `z-index: 1040`) to ensure it appears visibly on top of all elements.
