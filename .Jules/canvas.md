@@ -1,0 +1,3 @@
+## 2024-03-24 — Accessible Skip Link with Fixed Navigations
+**Learning:** When adding a skip-to-content link to a theme with a fixed top navigation bar, the default `sr-only` focus state might be hidden behind the nav or not visibly absolute. The built-in WordPress generic styles may not be sufficient or properly positioned.
+**Action:** Always provide explicit absolute positioning (`top: 1rem`, `left: 1rem`), a high `z-index` (e.g., 100000), and visible styling utilizing the theme's color variables (`var(--primary)`) for the `:focus` state of skip links to ensure they appear clearly over any sticky headers.
