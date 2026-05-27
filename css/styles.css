@@ -10181,3 +10181,21 @@ form .row:first-child .floating-label-form-group {
 .btn-social {
   margin-bottom: 0.5rem;
 }
+/* Canvas UX: Skip to content link */
+.skip-link.sr-only-focusable:focus {
+  position: absolute;
+  clip: auto;
+  clip-path: none;
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  height: auto;
+  left: 1rem;
+  padding: 1rem 1.5rem;
+  top: 1rem;
+  width: auto;
+  z-index: 100000;
+  background: var(--primary, #fc766a);
+  color: #fff;
+  border-radius: 4px;
+}
