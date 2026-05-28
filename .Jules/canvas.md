@@ -1,0 +1,3 @@
+## 2024-05-28 — Skip-to-content Link with Bootstrap 4 Utilities
+**Learning:** For visually hiding elements accessibly, use Bootstrap 4's built-in `.sr-only sr-only-focusable` classes instead of WordPress-specific classes (like `.screen-reader-text`). Ensure the custom `:focus` state uses `position: absolute` and a high `z-index` (e.g., `1040`) to appear above fixed navigation bars (which typically have a z-index of 1030).
+**Action:** When adding skip links in Bootstrap 4 themes, inherit and utilize the existing variables like `var(--primary)` for background color to maintain the established design system, and override the default focus behavior to ensure it remains visible above fixed elements.
