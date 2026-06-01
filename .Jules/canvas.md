@@ -1,0 +1,3 @@
+## 2024-05-24 — Bootstrap Skip Links
+**Learning:** When adding skip links to themes that utilize Bootstrap 4, it's better to leverage Bootstrap's built-in `.sr-only` and `.sr-only-focusable` classes rather than introducing WordPress-specific screen-reader-text classes to maintain consistent utility usage. Furthermore, when using a fixed top navigation (`.fixed-top` which has `z-index: 1030`), the skip link needs `position: absolute` on focus and a `z-index` higher than the navbar (e.g., `1050`) to remain visible when focused.
+**Action:** When working on Bootstrap-based WordPress themes, audit existing utility classes before adding custom screen-reader text utilities, and ensure skip link `z-index` accounts for any sticky/fixed headers.
