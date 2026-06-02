@@ -10181,3 +10181,17 @@ form .row:first-child .floating-label-form-group {
 .btn-social {
   margin-bottom: 0.5rem;
 }
+/* Skip to Content Link Custom Styles */
+.skip-link.sr-only-focusable:focus {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 1040;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  background-color: var(--primary);
+  border-radius: 0.5rem;
+  text-decoration: none;
+}

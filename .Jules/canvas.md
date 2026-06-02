@@ -1,0 +1,3 @@
+## 2024-05-24 — Built-in Bootstrap 4 accessible skip links
+**Learning:** For themes built with Bootstrap 4, you can leverage the built-in utility classes `.sr-only` and `.sr-only-focusable` to easily create visually hidden but focusable skip links without writing the entire clip/clip-path visually-hidden boilerplate. The element just needs a custom `:focus` state with `position: absolute`, a high `z-index` to sit over sticky headers, and matching theme colors.
+**Action:** Instead of adding generic or WordPress-specific `.screen-reader-text` classes and their associated CSS, check if the theme uses Bootstrap and reuse `.sr-only sr-only-focusable` for skip links, adding only the minimal custom focus styles needed to match the design system.
