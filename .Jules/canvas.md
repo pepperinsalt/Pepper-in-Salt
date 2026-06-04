@@ -1,0 +1,3 @@
+## 2024-06-04 — Accessibility: Skip Links with Bootstrap 4
+**Learning:** This static site uses Bootstrap 4, which provides `.sr-only` and `.sr-only-focusable` classes that are perfect for accessibly hiding skip links. However, because this theme uses a fixed top navigation bar, simply revealing the skip link isn't enough; it gets hidden under the navbar.
+**Action:** Always verify skip link visibility when fixed elements exist on the page. Use `position: absolute` with a high `z-index` (e.g., `100000`) and position it near the top left (e.g., `top: 1rem; left: 1rem`) on the `:focus` state to ensure it appears above fixed navigation bars. Inherit existing theme colors (like `var(--primary)`) to keep the skip link visually consistent with the theme.
