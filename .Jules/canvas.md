@@ -1,0 +1,3 @@
+## 2024-05-17 — Skip Link Z-Index over Fixed Navbar
+**Learning:** When adding a visually hidden skip link accessibly in Bootstrap 4 using `.sr-only.sr-only-focusable`, the default `:focus` state resets position to `static`. This causes it to become hidden behind fixed navigation bars (`.fixed-top` which has a high `z-index` of 1030).
+**Action:** Always provide custom styles for `.skip-link.sr-only-focusable:focus` to set `position: absolute` and a `z-index` higher than any sticky or fixed navigation elements (e.g., `z-index: 1040`).
