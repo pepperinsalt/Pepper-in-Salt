@@ -10197,3 +10197,9 @@ form .row:first-child .floating-label-form-group {
     color: #fff;
     border-radius: var(--radius-md, 0.25rem);
 }
+
+/* Global Focus Styles */
+:focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 3px;
+}
