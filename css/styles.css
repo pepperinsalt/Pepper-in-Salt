@@ -10182,6 +10182,7 @@ form .row:first-child .floating-label-form-group {
   margin-bottom: 0.5rem;
 }
 .skip-link.sr-only-focusable:focus {
+    position: absolute;
     clip: auto;
     clip-path: none;
     display: block;
