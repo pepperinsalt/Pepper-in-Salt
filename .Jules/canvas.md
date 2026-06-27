@@ -1,3 +1,6 @@
 ## 2024-11-20 — Using Bootstrap 4 Screen Reader Classes for Skip Links
 **Learning:** For older Bootstrap 4 themes like this static HTML freelancer site, using the built-in `.sr-only sr-only-focusable` classes is the most native way to hide a skip link accessibly. However, you still need custom CSS for the `:focus` state to make it look good and handle layering (`z-index: 100000` is needed to pop over the fixed `navbar` which sits at 1030).
 **Action:** When adding skip links to Bootstrap 4/5 projects, leverage their existing `.sr-only` (or `.visually-hidden` in BS5) classes instead of writing custom `.screen-reader-text` blocks. Always verify the maximum `z-index` in the project to ensure the skip link is not obscured by fixed headers.
+## 2024-11-20 — Accessible Icon-Only Links
+**Learning:** Icon-only links (like social media icons or scroll-to-top buttons) that consist only of an `<i>` tag must have an `aria-label` attribute on their parent `<a>` tag. Otherwise, screen readers will announce them as "link" without any context about their destination or purpose, severely impacting accessibility.
+**Action:** Whenever implementing icon-only links or buttons, always include a descriptive `aria-label` attribute on the interactive element (the `<a>` or `<button>`) to ensure WCAG 2.1 AA compliance.
